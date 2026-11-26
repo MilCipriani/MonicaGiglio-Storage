@@ -1,11 +1,16 @@
-media: media
-content:
-  - name: pages
-    label: Pages
-    type: collection
-    path: docs
-    fields:
-      - name: title
-        type: string
-      - name: body
-        type: rich-text
+media:
+  - name: momenti
+    label: Momenti
+    input: Momenti
+    output: /Momenti
+    rename: random
+    extensions:
+      - jpg
+      - jpeg
+      - png
+      - webp
+      - avif
+      - svg
+      - bmp
+      - tif
+      - tiff
