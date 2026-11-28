@@ -14,3 +14,25 @@ media:
       - bmp
       - tif
       - tiff
+
+content:
+  - name: momenti
+    label: Momenti
+    type: file
+    path: momenti.json
+    format: json
+    list: true
+    fields:
+      - name: image
+        label: Immagine
+        type: image
+        options:
+          media: momenti
+
+      - name: description
+        label: Descrizione
+        type: text
+
+      - name: alt
+        label: Descrizione accessibile
+        type: text
