@@ -1,6 +1,5 @@
 media:
   - name: momenti
-    label: Momenti
     input: Momenti
     output: /Momenti
     rename: random
