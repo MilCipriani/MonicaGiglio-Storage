@@ -1,7 +1,7 @@
 media:
-  - name: momenti
-    input: Momenti
-    output: /Momenti
+  - name: storage
+    input: Storage
+    output: /Storage
     rename: random
     extensions:
       - jpg
@@ -26,7 +26,7 @@ content:
         label: Immagine
         type: image
         options:
-          media: momenti
+          media: storage
 
       - name: description
         label: Descrizione
