@@ -28,10 +28,18 @@ content:
         options:
           media: storage
 
-      - name: description
-        label: Descrizione
+      - name: description_it
+        label: Descrizione Italiano
         type: text
 
-      - name: alt
-        label: Descrizione accessibile
+      - name: description_es
+        label: Descrizione Spagnolo
+        type: text
+
+      - name: alt_it
+        label: Descrizione accessibile Italiano
+        type: text
+
+      - name: alt_es
+        label: Descrizione accessibile Spagnolo
         type: text
